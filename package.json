@@ -15,7 +15,7 @@
     "url": "https://github.com/richardtaylordawson/apple-music-activity/issues"
   },
   "devDependencies": {
-    "@babel/core": "^7.5.5",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.5.5",
     "@pwabuilder/pwainstall": "^1.6.7",
     "browser-sync": "^2.26.3",
